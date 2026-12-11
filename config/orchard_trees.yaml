@@ -1,0 +1,26 @@
+# Generado por tools/generate_world.py
+# trees: arboles MAPEADOS (los usa el planificador y el detector para ignorarlos)
+trees:
+  - {id: cacao_0_0, x: 3.0, y: -2.5}
+  - {id: cacao_0_1, x: 7.0, y: -2.5}
+  - {id: cacao_0_2, x: 11.0, y: -2.5}
+  - {id: cacao_0_3, x: 15.0, y: -2.5}
+  - {id: cacao_0_4, x: 19.0, y: -2.5}
+  - {id: cacao_0_5, x: 23.0, y: -2.5}
+  - {id: cacao_1_0, x: 3.0, y: 2.5}
+  - {id: cacao_1_1, x: 7.0, y: 2.5}
+  - {id: cacao_1_2, x: 11.0, y: 2.5}
+  - {id: cacao_1_3, x: 15.0, y: 2.5}
+  - {id: cacao_1_4, x: 19.0, y: 2.5}
+  - {id: cacao_1_5, x: 23.0, y: 2.5}
+  - {id: cacao_2_0, x: 3.0, y: 7.5}
+  - {id: cacao_2_1, x: 7.0, y: 7.5}
+  - {id: cacao_2_2, x: 11.0, y: 7.5}
+  - {id: cacao_2_3, x: 15.0, y: 7.5}
+  - {id: cacao_2_4, x: 19.0, y: 7.5}
+  - {id: cacao_2_5, x: 23.0, y: 7.5}
+# unmapped_obstacles: solo documentacion/pruebas; el robot NO los lee
+unmapped_obstacles:
+  - {id: obstaculo_caja_1, shape: box, x: 9.0, y: 0.0}
+  - {id: obstaculo_barril, shape: cyl, x: 21.0, y: 0.0}
+  - {id: obstaculo_caja_2, shape: box, x: 17.0, y: 5.0}

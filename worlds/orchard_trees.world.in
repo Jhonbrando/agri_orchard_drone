@@ -1,0 +1,677 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="orchard_world">
+    <light name="sun" type="directional">
+      <cast_shadows>1</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+    <model name="ground">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry>
+        </collision>
+        <visual name="visual">
+          <cast_shadows>false</cast_shadows>
+          <geometry><plane><normal>0 0 1</normal><size>100 100</size></plane></geometry>
+          <material>
+            <ambient>0.55 0.42 0.28 1</ambient>
+            <diffuse>0.55 0.42 0.28 1</diffuse>
+            <specular>0.02 0.02 0.02 1</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <gravity>0 0 -9.8</gravity>
+    <physics type="ode"><max_step_size>0.001</max_step_size><real_time_factor>1</real_time_factor></physics>
+    <gui><camera name="user_camera"><pose>-8 -9 9 0 0.6 0.9</pose></camera></gui>
+
+    <model name="bed_0">
+      <static>true</static>
+      <pose>13.0 -2.5 0.01 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry><box><size>23.0 1.0 0.02</size></box></geometry>
+          <material><ambient>0.4 0.28 0.15 1</ambient><diffuse>0.4 0.28 0.15 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="cacao_0_0">
+      <static>true</static>
+      <pose>3.0 -2.5 0 0 0 2.035</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_0_1">
+      <static>true</static>
+      <pose>7.0 -2.5 0 0 0 0.948</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_0_2">
+      <static>true</static>
+      <pose>11.0 -2.5 0 0 0 4.090</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_0_3">
+      <static>true</static>
+      <pose>15.0 -2.5 0 0 0 0.455</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_0_4">
+      <static>true</static>
+      <pose>19.0 -2.5 0 0 0 3.367</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_0_5">
+      <static>true</static>
+      <pose>23.0 -2.5 0 0 0 2.298</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+
+    <model name="bed_1">
+      <static>true</static>
+      <pose>13.0 2.5 0.01 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry><box><size>23.0 1.0 0.02</size></box></geometry>
+          <material><ambient>0.4 0.28 0.15 1</ambient><diffuse>0.4 0.28 0.15 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="cacao_1_0">
+      <static>true</static>
+      <pose>3.0 2.5 0 0 0 0.364</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_1_1">
+      <static>true</static>
+      <pose>7.0 2.5 0 0 0 3.188</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_1_2">
+      <static>true</static>
+      <pose>11.0 2.5 0 0 0 0.236</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_1_3">
+      <static>true</static>
+      <pose>15.0 2.5 0 0 0 2.725</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_1_4">
+      <static>true</static>
+      <pose>19.0 2.5 0 0 0 0.439</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_1_5">
+      <static>true</static>
+      <pose>23.0 2.5 0 0 0 0.570</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+
+    <model name="bed_2">
+      <static>true</static>
+      <pose>13.0 7.5 0.01 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry><box><size>23.0 1.0 0.02</size></box></geometry>
+          <material><ambient>0.4 0.28 0.15 1</ambient><diffuse>0.4 0.28 0.15 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="cacao_2_0">
+      <static>true</static>
+      <pose>3.0 7.5 0 0 0 2.667</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_2_1">
+      <static>true</static>
+      <pose>7.0 7.5 0 0 0 5.195</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_2_2">
+      <static>true</static>
+      <pose>11.0 7.5 0 0 0 0.778</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_2_3">
+      <static>true</static>
+      <pose>15.0 7.5 0 0 0 1.403</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_2_4">
+      <static>true</static>
+      <pose>19.0 7.5 0 0 0 3.942</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+    <model name="cacao_2_5">
+      <static>true</static>
+      <pose>23.0 7.5 0 0 0 5.954</pose>
+      <link name="link">
+      <visual name="trunk">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/trunk.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.30 0.18 0.08 1</ambient><diffuse>0.30 0.18 0.08 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="pods">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/pods.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.85 0.55 0.10 1</ambient><diffuse>0.85 0.55 0.10 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <visual name="leaves">
+        <geometry><mesh><uri>file://@MODELS_DIR@/cacao_tree/meshes/leaves.stl</uri></mesh></geometry>
+        <material>
+          <ambient>0.12 0.45 0.12 1</ambient><diffuse>0.12 0.45 0.12 1</diffuse><specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <collision name="trunk_col">
+        <pose>0 0 0.596 0 0 0</pose>
+        <geometry><cylinder><radius>0.12</radius><length>1.191</length></cylinder></geometry>
+      </collision>
+      <collision name="crown_col">
+        <pose>0.065 -0.008 1.757 0 0 0</pose>
+        <geometry><sphere><radius>0.954</radius></sphere></geometry>
+      </collision>
+    </link>
+    </model>
+
+    <model name="obstaculo_caja_1">
+      <static>true</static>
+      <pose>9.0 0.0 0.8 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.5 0.5 1.6</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>0.5 0.5 1.6</size></box></geometry>
+          <material><ambient>0.9 0.25 0.05 1</ambient><diffuse>0.95 0.3 0.05 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="obstaculo_barril">
+      <static>true</static>
+      <pose>21.0 0.0 0.8 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><cylinder><radius>0.3</radius><length>1.6</length></cylinder></geometry></collision>
+        <visual name="visual">
+          <geometry><cylinder><radius>0.3</radius><length>1.6</length></cylinder></geometry>
+          <material><ambient>0.9 0.25 0.05 1</ambient><diffuse>0.95 0.3 0.05 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="obstaculo_caja_2">
+      <static>true</static>
+      <pose>17.0 5.0 0.8 0 0 0</pose>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>0.5 0.5 1.6</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>0.5 0.5 1.6</size></box></geometry>
+          <material><ambient>0.9 0.25 0.05 1</ambient><diffuse>0.95 0.3 0.05 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>

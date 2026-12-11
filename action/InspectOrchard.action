@@ -1,0 +1,23 @@
+# ---- Goal: parametros de la mision (0 = usar el valor por defecto) ----
+float32 cruise_speed      # m/s entre arboles (defecto 1.2)
+float32 inspect_speed     # m/s cerca del arbol: aproximacion y vuelta (defecto 0.4)
+float32 orbit_radius      # m, radio de la vuelta al arbol (defecto 1.6)
+float32 hover_time        # s detenido en cada punto de chequeo (defecto 2.0)
+int32 max_trees           # 0 = todos los arboles
+---
+# ---- Result ----
+bool success
+int32 trees_inspected
+int32 trees_with_fruit
+int32 obstacles_avoided   # maniobras de esquive completadas
+float32 total_time        # s
+string summary
+---
+# ---- Feedback ----
+int32 tree_index          # arbol actual (1..total_trees)
+int32 total_trees
+string tree_id
+string phase              # TAKEOFF, TRANSIT, APPROACH, ORBIT, CHECK_FRUIT, AVOID, RETURN, LANDING
+float32 speed             # m/s comandados
+float32 distance_to_tree  # m al centro del arbol actual
+float32 orbit_progress    # 0..1 de la vuelta actual

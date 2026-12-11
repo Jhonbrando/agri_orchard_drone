@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# artefactos de colcon (por si se compila dentro de la carpeta)
+build/
+install/
+log/
+# salidas de plot_env_map
+env_health_map.png
+env_log.csv
